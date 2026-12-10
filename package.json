@@ -1,0 +1,28 @@
+{
+  "name": "llm-structured-extraction",
+  "version": "0.1.0",
+  "description": "Reliable structured extraction from free text with an LLM: schema, validation, one repair, normalization, dedup and evaluation.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.test.json",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "test": "vitest run",
+    "extract": "npm run build && node dist/cli.js"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "@types/node": "^22.20.8",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

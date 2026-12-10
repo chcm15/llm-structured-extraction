@@ -1,0 +1,268 @@
+{
+  "events": [
+    {
+      "sources": ["p01", "p14"],
+      "title": "Sarau na Praça",
+      "date": "2027-03-06",
+      "time": "19:00",
+      "venue": "Coreto da Praça das Mangueiras",
+      "address": null,
+      "price": {
+        "kind": "free"
+      },
+      "category": "literatura",
+      "contact": "sarau.aurora@example.com",
+      "review": []
+    },
+    {
+      "sources": ["p02"],
+      "title": "Roda de samba do Quintal Cultural",
+      "date": "2027-03-05",
+      "time": "20:30",
+      "venue": "Quintal Cultural",
+      "address": "Rua das Acácias, 120",
+      "price": {
+        "kind": "paid",
+        "cents": 1500
+      },
+      "category": "musica",
+      "contact": "(00) 90000-1201",
+      "review": []
+    },
+    {
+      "sources": ["p03", "p17"],
+      "title": "Feira de Trocas da Vila Aurora",
+      "date": "2027-03-07",
+      "time": "09:00",
+      "venue": "Biblioteca Comunitária da Vila Aurora",
+      "address": "Rua dos Ipês, s/n",
+      "price": {
+        "kind": "free"
+      },
+      "category": "feira",
+      "contact": null,
+      "review": ["address"]
+    },
+    {
+      "sources": ["p04"],
+      "title": "Oficina de bonecas de pano",
+      "date": "2027-03-07",
+      "time": "10:00",
+      "venue": "Biblioteca Comunitária da Vila Aurora",
+      "address": null,
+      "price": {
+        "kind": "paid",
+        "cents": 500
+      },
+      "category": "oficina",
+      "contact": "oficinas@example.com",
+      "review": []
+    },
+    {
+      "sources": ["p05", "p20", "p24"],
+      "title": "Cinema na Laje",
+      "date": "2027-03-05",
+      "time": "19:30",
+      "venue": "Laje do Galpão Ipê",
+      "address": null,
+      "price": {
+        "kind": "free"
+      },
+      "category": "cinema",
+      "contact": null,
+      "review": []
+    },
+    {
+      "sources": ["p06"],
+      "title": "Ensaio aberto do grupo de teatro Pé de Moleque",
+      "date": "2027-03-04",
+      "time": null,
+      "venue": "Teatro de Arena da Vila",
+      "address": null,
+      "price": null,
+      "category": "teatro",
+      "contact": null,
+      "review": ["time", "price"]
+    },
+    {
+      "sources": ["p07"],
+      "title": "Aula de forró pé-de-serra p/ iniciantes",
+      "date": "2027-03-09",
+      "time": "19:00",
+      "venue": "Salão da Associação de Moradores",
+      "address": "Av. Central",
+      "price": {
+        "kind": "paid",
+        "cents": 1000
+      },
+      "category": "danca",
+      "contact": "(00) 90000-1307",
+      "review": ["address"]
+    },
+    {
+      "sources": ["p08", "p22"],
+      "title": "Oficina de xilogravura com o Ateliê Aurora",
+      "date": "2027-03-13",
+      "time": "14:00",
+      "venue": "Centro Cultural Aurora",
+      "address": "Rua das Palmeiras, 45",
+      "price": {
+        "kind": "paid",
+        "cents": 3000
+      },
+      "category": "oficina",
+      "contact": "atelie@example.com",
+      "review": []
+    },
+    {
+      "sources": ["p09"],
+      "title": "Exposição \"Retratos da Vila\"",
+      "date": "2027-03-12",
+      "time": "18:00",
+      "venue": "Galeria do Centro Cultural Aurora",
+      "address": "Rua das Palmeiras, 45",
+      "price": {
+        "kind": "free"
+      },
+      "category": "exposicao",
+      "contact": null,
+      "review": []
+    },
+    {
+      "sources": ["p10"],
+      "title": "Roda de samba do Quintal Cultural",
+      "date": "2027-03-12",
+      "time": "20:30",
+      "venue": "Quintal Cultural",
+      "address": "Rua das Acácias, 120",
+      "price": {
+        "kind": "paid",
+        "cents": 1500
+      },
+      "category": "musica",
+      "contact": null,
+      "review": []
+    },
+    {
+      "sources": ["p11"],
+      "title": "Show de rock com as bandas Ferrugem e Vira-Lata",
+      "date": "2027-03-06",
+      "time": "21:00",
+      "venue": "Galpão Ipê",
+      "address": null,
+      "price": {
+        "kind": "paid",
+        "cents": 2000
+      },
+      "category": "musica",
+      "contact": null,
+      "review": ["date", "price"]
+    },
+    {
+      "sources": ["p13"],
+      "title": "Festa junina fora de época",
+      "date": null,
+      "time": "16:00",
+      "venue": "Quadra da Escola Estadual Vila Aurora",
+      "address": null,
+      "price": null,
+      "category": "festa",
+      "contact": null,
+      "review": ["date", "price"]
+    },
+    {
+      "sources": ["p15"],
+      "title": "Leitura dramatizada de \"O Auto da Vila\"",
+      "date": "2027-03-20",
+      "time": "17:00",
+      "venue": "Biblioteca Comunitária da Vila Aurora",
+      "address": null,
+      "price": {
+        "kind": "free"
+      },
+      "category": "teatro",
+      "contact": null,
+      "review": []
+    },
+    {
+      "sources": ["p16"],
+      "title": "Aulão de dança de rua",
+      "date": "2027-03-14",
+      "time": "09:00",
+      "venue": "Quadra da Escola Estadual Vila Aurora",
+      "address": null,
+      "price": {
+        "kind": "free"
+      },
+      "category": "danca",
+      "contact": "danca.vila@example.com",
+      "review": []
+    },
+    {
+      "sources": ["p18"],
+      "title": "Coral da Terceira Idade apresenta: Canções de Roda",
+      "date": "2027-03-10",
+      "time": "15:00",
+      "venue": "Centro Cultural Aurora",
+      "address": null,
+      "price": null,
+      "category": "musica",
+      "contact": null,
+      "review": ["price"]
+    },
+    {
+      "sources": ["p19"],
+      "title": "Clube de leitura",
+      "date": "2027-03-11",
+      "time": "19:00",
+      "venue": "Biblioteca Comunitária da Vila Aurora",
+      "address": null,
+      "price": {
+        "kind": "free"
+      },
+      "category": "literatura",
+      "contact": null,
+      "review": []
+    },
+    {
+      "sources": ["p21"],
+      "title": "Teatro infantil: \"A Galinha Sabida\"",
+      "date": "2027-03-21",
+      "time": "16:00",
+      "venue": "Teatro de Arena da Vila",
+      "address": null,
+      "price": {
+        "kind": "paid",
+        "cents": 1000
+      },
+      "category": "teatro",
+      "contact": "(00) 90000-1421",
+      "review": []
+    },
+    {
+      "sources": ["p23"],
+      "title": "Mutirão de grafite",
+      "date": "2027-03-27",
+      "time": "08:00",
+      "venue": null,
+      "address": "Rua das Acácias",
+      "price": null,
+      "category": "outro",
+      "contact": "muro.vivo@example.com",
+      "review": ["address", "price"]
+    },
+    {
+      "sources": ["p25"],
+      "title": "Bazar beneficente da creche",
+      "date": "2027-03-13",
+      "time": "10:00",
+      "venue": "Salão da Associação de Moradores",
+      "address": null,
+      "price": null,
+      "category": "feira",
+      "contact": null,
+      "review": ["price"]
+    }
+  ],
+  "notEvents": ["p12"]
+}

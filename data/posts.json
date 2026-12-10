@@ -1,0 +1,106 @@
+{
+  "referenceDate": "2027-03-03",
+  "timezoneOffset": "-03:00",
+  "posts": [
+    {
+      "id": "p01",
+      "text": "SARAU NA PRAÇA!!! 🎤\nSábado, 6 de março, a partir das 19h, no Coreto da Praça das Mangueiras.\nEntrada gratuita. Traga sua poesia!\nInfo: sarau.aurora@example.com"
+    },
+    {
+      "id": "p02",
+      "text": "Roda de samba do Quintal Cultural - nesta sexta, 20h30. Couvert R$ 15,00. Rua das Acácias, 120. Reservas pelo (00) 90000-1201"
+    },
+    {
+      "id": "p03",
+      "text": "Feira de Trocas da Vila Aurora\nDomingo, 7/3, das 9h às 13h\nBiblioteca Comunitária da Vila Aurora (Rua dos Ipês, s/n)\nTraga livros, brinquedos e roupas. Não precisa pagar nada."
+    },
+    {
+      "id": "p04",
+      "text": "oficina de bonecas de pano com a turma da biblioteca, domingo 7 de março às 10 da manhã, Biblioteca Comunitária da Vila Aurora. vagas limitadas, inscrições: oficinas@example.com. R$ 5 o material"
+    },
+    {
+      "id": "p05",
+      "text": "CINEMA NA LAJE 🎬 sessão de curtas nacionais nesta sexta (5/3) às 19h30 na Laje do Galpão Ipê. Pipoca por conta da casa, entrada franca!"
+    },
+    {
+      "id": "p06",
+      "text": "Ensaio aberto do grupo de teatro Pé de Moleque. Quinta, 4 de março, às 8. Teatro de Arena da Vila. Contribuição voluntária."
+    },
+    {
+      "id": "p07",
+      "text": "Aula de forró pé-de-serra p/ iniciantes!! toda terça, mas a primeira é dia 9/03 às 19h. Salão da Associação de Moradores, Av. Central (perto da padaria). 10 reais por aula. zap (00) 90000-1307"
+    },
+    {
+      "id": "p08",
+      "text": "Oficina de xilogravura com o Ateliê Aurora - sábado 13 de março, 14h às 17h, no Centro Cultural Aurora (Rua das Palmeiras, 45). Inscrição R$ 30,00 com material incluso. Contato: atelie@example.com"
+    },
+    {
+      "id": "p09",
+      "text": "Exposição \"Retratos da Vila\": fotografias de moradores. Abertura dia 12/03 (sexta) às 18h, Galeria do Centro Cultural Aurora, Rua das Palmeiras, 45. Grátis. Visitação até 30/03."
+    },
+    {
+      "id": "p10",
+      "text": "Roda de samba do Quintal Cultural, sexta 12/03, 20h30, couvert 15 reais. Rua das Acácias, 120."
+    },
+    {
+      "id": "p11",
+      "text": "Show de rock com as bandas Ferrugem e Vira-Lata no Galpão Ipê!!! sábado que vem, portas 21h. Ingresso antecipado R$ 20 / na porta R$ 25. Classificação 16 anos."
+    },
+    {
+      "id": "p12",
+      "text": "Perdi meu guarda-chuva azul ontem na praça, se alguém achar me avisa 🙏"
+    },
+    {
+      "id": "p13",
+      "text": "Festa junina fora de época!! Dia 30/02 a partir das 16h na Quadra da Escola Estadual Vila Aurora. Comidas típicas a partir de R$ 3. Traje caipira 😄"
+    },
+    {
+      "id": "p14",
+      "text": "Lembrete: o Sarau da Praça é neste sábado (06/03), 19h, Coreto da Praça das Mangueiras. Grátis, como sempre."
+    },
+    {
+      "id": "p15",
+      "text": "Leitura dramatizada de \"O Auto da Vila\" pelo grupo Pé de Moleque. Dia 20/03/2027, sábado, 17h. Biblioteca Comunitária da Vila Aurora. Livre e gratuito."
+    },
+    {
+      "id": "p16",
+      "text": "Aulão de dança de rua na Quadra da Escola Estadual Vila Aurora, domingo 14/3 às 9h. Grátis pra todas as idades. Dúvidas: danca.vila@example.com"
+    },
+    {
+      "id": "p17",
+      "text": "Feira de trocas na biblioteca comunitária domingo dia 7. Começa 9 da manhã. Grátis. Leve o que não usa mais!"
+    },
+    {
+      "id": "p18",
+      "text": "🎶 Coral da Terceira Idade apresenta: Canções de Roda. Centro Cultural Aurora, quarta-feira 10/03, 15h. Entrada: 1 kg de alimento não perecível."
+    },
+    {
+      "id": "p19",
+      "text": "Clube de leitura - encontro de março: vamos discutir \"Vidas no Quintal\". Quinta 11/3, 19h, na Biblioteca Comunitária da Vila Aurora. Aberto ao público, sem custo."
+    },
+    {
+      "id": "p20",
+      "text": "Galera, sexta tem Cinema na Laje de novo! curtas nacionais, 19:30, Galpão Ipê (sobe pela escada lateral). De graça."
+    },
+    {
+      "id": "p21",
+      "text": "TEATRO INFANTIL: \"A Galinha Sabida\" no Teatro de Arena da Vila. Dom 21/03 às 16h. Ingressos R$ 10 (crianças até 5 anos não pagam). Contato (00) 90000-1421"
+    },
+    {
+      "id": "p22",
+      "text": "Últimas vagas p/ oficina de xilogravura do dia 13! Centro Cultural Aurora, 14h. 30 reais. atelie@example.com"
+    },
+    {
+      "id": "p23",
+      "text": "Mutirão de grafite na Rua das Acácias! Sábado 27/03, a partir das 8h. Traga tinta se puder. Org.: Coletivo Muro Vivo, muro.vivo@example.com"
+    },
+    {
+      "id": "p24",
+      "text": "cinema na laje sexta 5/3 19h30 galpao ipe entrada franca"
+    },
+    {
+      "id": "p25",
+      "text": "Bazar beneficente da creche: sáb 13/03 e dom 14/03, 10h às 16h, Salão da Associação de Moradores. Peças a partir de R$ 2."
+    }
+  ]
+}
